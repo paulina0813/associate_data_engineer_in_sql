@@ -1,1 +1,0 @@
-# associate_data_engineer_in_sql
